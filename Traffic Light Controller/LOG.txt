@@ -1,0 +1,123 @@
+[2026-12-04 15:34:33 UTC] vcs -full64 -licqueue '-timescale=1ns/1ns' '+vcs+flush+all' '+warn=all' '-sverilog' design.sv testbench.sv  && ./simv +vcs+lic+wait  
+
+Warning-[LINX_KRNL] Unsupported Linux kernel
+  Linux kernel '7.0.0-30-generic' is not supported.
+  Supported versions are
+   Linux_aarch64: 4.*, 5.*
+   Linux_x86: 3.10*, 4.*, 5.*, 6.*
+   Ubuntu: 3.0*, 3.1*, 4.4*, 4.1*, and 5.*
+   Suse32: 3.0*, 3.12*, 4.*, and 5.*
+
+                         Chronologic VCS (TM)
+       Version X-2025.06-SP1_Full64 -- Fri Dec  4 10:34:35 2026
+
+                    Copyright (c) 1991 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Parsing design file 'design.sv'
+Parsing design file 'testbench.sv'
+Top Level Modules:
+       traffic_light_controller_tb
+TimeScale is 1 ns / 1 ns
+Starting vcs inline pass...
+1 module and 0 UDP read.
+recompiling module traffic_light_controller_tb
+rm -f _cuarc*.so _csrc*.so pre_vcsobj_*.so share_vcsobj_*.so
+if [ -x ../simv ]; then chmod a-x ../simv; fi
+g++  -o ../simv      -rdynamic  -Wl,-rpath='$ORIGIN'/simv.daidir -Wl,-rpath=./simv.daidir -Wl,-rpath=/apps/vcsmx/vcs/X-2025.06-SP1/linux64/lib -L/apps/vcsmx/vcs/X-2025.06-SP1/linux64/lib  -Wl,-rpath-link=./   objs/amcQw_d.o  _302_archive_1.so  SIM_l.o       rmapats_mop.o rmapats.o rmar.o rmar_nd.o  rmar_llvm_0_1.o rmar_llvm_0_0.o            -lvirsim -lerrorinf -lsnpsmalloc -lvfs      -lvcsnew -ldistsimclient -lsimprofile -luclinative /apps/vcsmx/vcs/X-2025.06-SP1/linux64/lib/vcs_tls.o   -Wl,-whole-archive  -lvcsucli    -Wl,-no-whole-archive          /apps/vcsmx/vcs/X-2025.06-SP1/linux64/lib/vcs_save_restore_new.o -ldl  -lc -lm -lpthread -ldl 
+../simv up to date
+CPU time: .541 seconds to compile + .465 seconds to elab + .552 seconds to link
+Chronologic VCS simulator copyright 1991-2025
+Contains Synopsys proprietary information.
+Compiler version X-2025.06-SP1_Full64; Runtime version X-2025.06-SP1_Full64;  Dec  4 10:34 2026
+Time=0,clk=0,rst=1,ped_req=0,NS=xxx,EW=xxx,ped_walk=x
+Time=5,clk=1,rst=1,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=10,clk=0,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=15,clk=1,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=20,clk=0,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=25,clk=1,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=30,clk=0,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=35,clk=1,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=40,clk=0,rst=0,ped_req=1,NS=001,EW=100,ped_walk=0
+Time=45,clk=1,rst=0,ped_req=1,NS=001,EW=100,ped_walk=0
+Time=50,clk=0,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=55,clk=1,rst=0,ped_req=0,NS=010,EW=100,ped_walk=0
+Time=60,clk=0,rst=0,ped_req=0,NS=010,EW=100,ped_walk=0
+Time=65,clk=1,rst=0,ped_req=0,NS=010,EW=100,ped_walk=0
+Time=70,clk=0,rst=0,ped_req=0,NS=010,EW=100,ped_walk=0
+Time=75,clk=1,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=80,clk=0,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=85,clk=1,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=90,clk=0,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=95,clk=1,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=100,clk=0,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=105,clk=1,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=110,clk=0,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=115,clk=1,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=120,clk=0,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=125,clk=1,rst=0,ped_req=0,NS=100,EW=010,ped_walk=0
+Time=130,clk=0,rst=0,ped_req=0,NS=100,EW=010,ped_walk=0
+Time=135,clk=1,rst=0,ped_req=0,NS=100,EW=010,ped_walk=0
+Time=140,clk=0,rst=0,ped_req=0,NS=100,EW=010,ped_walk=0
+Time=145,clk=1,rst=0,ped_req=0,NS=100,EW=100,ped_walk=1
+Time=150,clk=0,rst=0,ped_req=0,NS=100,EW=100,ped_walk=1
+Time=155,clk=1,rst=0,ped_req=0,NS=100,EW=100,ped_walk=1
+Time=160,clk=0,rst=0,ped_req=0,NS=100,EW=100,ped_walk=1
+Time=165,clk=1,rst=0,ped_req=0,NS=100,EW=100,ped_walk=1
+Time=170,clk=0,rst=0,ped_req=0,NS=100,EW=100,ped_walk=1
+Time=175,clk=1,rst=0,ped_req=0,NS=100,EW=100,ped_walk=1
+Time=180,clk=0,rst=0,ped_req=0,NS=100,EW=100,ped_walk=1
+Time=185,clk=1,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=190,clk=0,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=195,clk=1,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=200,clk=0,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=205,clk=1,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=210,clk=0,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=215,clk=1,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=220,clk=0,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=225,clk=1,rst=0,ped_req=0,NS=001,EW=100,ped_walk=0
+Time=230,clk=0,rst=0,ped_req=1,NS=001,EW=100,ped_walk=0
+Time=235,clk=1,rst=0,ped_req=1,NS=010,EW=100,ped_walk=0
+Time=240,clk=0,rst=0,ped_req=0,NS=010,EW=100,ped_walk=0
+Time=245,clk=1,rst=0,ped_req=0,NS=010,EW=100,ped_walk=0
+Time=250,clk=0,rst=0,ped_req=0,NS=010,EW=100,ped_walk=0
+Time=255,clk=1,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=260,clk=0,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=265,clk=1,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=270,clk=0,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=275,clk=1,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=280,clk=0,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=285,clk=1,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=290,clk=0,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=295,clk=1,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=300,clk=0,rst=0,ped_req=0,NS=100,EW=001,ped_walk=0
+Time=305,clk=1,rst=0,ped_req=0,NS=100,EW=010,ped_walk=0
+Time=310,clk=0,rst=0,ped_req=0,NS=100,EW=010,ped_walk=0
+Time=315,clk=1,rst=0,ped_req=0,NS=100,EW=010,ped_walk=0
+Time=320,clk=0,rst=0,ped_req=0,NS=100,EW=010,ped_walk=0
+Time=325,clk=1,rst=0,ped_req=0,NS=100,EW=100,ped_walk=1
+Time=330,clk=0,rst=0,ped_req=0,NS=100,EW=100,ped_walk=1
+Time=335,clk=1,rst=0,ped_req=0,NS=100,EW=100,ped_walk=1
+$finish called from file "testbench.sv", line 57.
+$finish at simulation time                  340
+           V C S   S i m u l a t i o n   R e p o r t 
+Time: 340 ns
+CPU Time:      0.440 seconds;       Data structure size:   0.0Mb
+Fri Dec  4 10:34:37 2026
+Finding VCD file...
+./dump.vcd
+[2026-12-04 15:34:37 UTC] Opening EPWave...
+Done
